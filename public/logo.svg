@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <!-- Outer ring -->
+  <circle cx="110" cy="110" r="108" fill="white" stroke="#1a1a1a" stroke-width="2"/>
+  <!-- Inner ring -->
+  <circle cx="110" cy="110" r="96" fill="white" stroke="#1a1a1a" stroke-width="1.5"/>
+
+  <!-- Curved text path top: RASHTRIYA NURSING SCHOOL, -->
+  <defs>
+    <path id="topArc" d="M 20,110 A 90,90 0 1,1 200,110" fill="none"/>
+    <path id="bottomArc" d="M 30,125 A 85,85 0 0,0 190,125" fill="none"/>
+  </defs>
+  <text font-family="Arial, sans-serif" font-weight="800" font-size="15" fill="#1565C0" letter-spacing="1.5">
+    <textPath href="#topArc" startOffset="5%">RASHTRIYA NURSING SCHOOL, RAJURA</textPath>
+  </text>
+
+  <!-- Blue cupped hands -->
+  <!-- Left hand -->
+  <g fill="#1565C0">
+    <!-- Left palm -->
+    <ellipse cx="72" cy="155" rx="22" ry="9" transform="rotate(-20,72,155)"/>
+    <ellipse cx="62" cy="148" rx="5" ry="15" transform="rotate(-30,62,148)"/>
+    <ellipse cx="68" cy="143" rx="5" ry="16" transform="rotate(-20,68,143)"/>
+    <ellipse cx="76" cy="141" rx="5" ry="17" transform="rotate(-10,76,141)"/>
+    <ellipse cx="84" cy="143" rx="5" ry="16" transform="rotate(0,84,143)"/>
+  </g>
+  <!-- Right hand -->
+  <g fill="#1565C0">
+    <ellipse cx="148" cy="155" rx="22" ry="9" transform="rotate(20,148,155)"/>
+    <ellipse cx="158" cy="148" rx="5" ry="15" transform="rotate(30,158,148)"/>
+    <ellipse cx="152" cy="143" rx="5" ry="16" transform="rotate(20,152,143)"/>
+    <ellipse cx="144" cy="141" rx="5" ry="17" transform="rotate(10,144,141)"/>
+    <ellipse cx="136" cy="143" rx="5" ry="16" transform="rotate(0,136,143)"/>
+  </g>
+
+  <!-- Nurse figure body -->
+  <g fill="#9C2866">
+    <!-- Head -->
+    <circle cx="110" cy="78" r="14"/>
+    <!-- Nurse cap -->
+    <rect x="97" y="63" width="26" height="9" rx="4"/>
+    <!-- Cross on cap -->
+    <rect x="108" y="58" width="4" height="11" fill="white"/>
+    <rect x="104" y="62" width="12" height="4" fill="white"/>
+    <!-- Body / torso -->
+    <path d="M 90,100 Q 90,92 110,92 Q 130,92 130,100 L 128,138 Q 120,145 110,145 Q 100,145 92,138 Z"/>
+    <!-- Collar/jacket lines -->
+    <line x1="110" y1="92" x2="103" y2="108" stroke="white" stroke-width="1.5"/>
+    <line x1="110" y1="92" x2="117" y2="108" stroke="white" stroke-width="1.5"/>
+  </g>
+
+  <!-- Decorative leaf/petal accents -->
+  <g fill="#9C2866" opacity="0.8">
+    <ellipse cx="90" cy="105" rx="4" ry="9" transform="rotate(-40,90,105)"/>
+    <ellipse cx="83" cy="118" rx="3" ry="7" transform="rotate(-55,83,118)"/>
+    <ellipse cx="130" cy="105" rx="4" ry="9" transform="rotate(40,130,105)"/>
+    <ellipse cx="137" cy="118" rx="3" ry="7" transform="rotate(55,137,118)"/>
+  </g>
+</svg>
